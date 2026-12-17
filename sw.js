@@ -3,7 +3,7 @@ const ASSETS = ['./','index.html','styles.css','app.js','manifest.webmanifest',
   'icons/icon.svg','icons/icon-192.png','icons/icon-512.png',
   'data/lovelive_series_videos.csv','data/eda_summary.json'];
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(CACHE).then(c => Promise.allSettled(ASSETS.map(a => c.add(a)))).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k))))

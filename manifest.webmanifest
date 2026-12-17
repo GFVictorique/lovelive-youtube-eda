@@ -1,1 +1,49 @@
-{"background_color":"#fff7fa","description":"Love Live! 系列官方 YouTube 頻道公開長影片探索性數據分析","display":"standalone","icons":[{"purpose":"any","sizes":"192x192","src":"icons/icon-192.png","type":"image/png"},{"purpose":"any","sizes":"512x512","src":"icons/icon-512.png","type":"image/png"},{"purpose":"maskable","sizes":"512x512","src":"icons/icon-512.png","type":"image/png"},{"purpose":"any","sizes":"any","src":"icons/icon.svg","type":"image/svg+xml"}],"lang":"zh-Hant","name":"Love Live! YouTube 影片 EDA","scope":"./","short_name":"LoveLive EDA","start_url":"./","theme_color":"#e91e63"}
+{
+  "background_color": "#fff7fa",
+  "description": "Love Live! 系列官方 YouTube 頻道公開長影片探索性數據分析",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "192x192",
+      "src": "icons/icon-192.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "512x512",
+      "src": "icons/icon-512.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "maskable",
+      "sizes": "512x512",
+      "src": "icons/icon-512.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "any",
+      "src": "icons/icon.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "icons/icon.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "lang": "zh-Hant",
+  "name": "Love Live! YouTube 影片 EDA",
+  "scope": "./",
+  "short_name": "LoveLive EDA",
+  "start_url": "./",
+  "theme_color": "#e91e63"
+}
