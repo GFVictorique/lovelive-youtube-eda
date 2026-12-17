@@ -1,0 +1,2354 @@
+{
+  "generated_at": "2026-12-17T11:08:35+08:00",
+  "extraction_start": "2026-12-17T10:46:39+08:00",
+  "extraction_end": "2026-12-17T11:08:29+08:00",
+  "source": {
+    "channel": "(Love Live! series)ラブライブ！シリーズ公式チャンネル",
+    "handle": "@lovelive_series",
+    "channel_id": "UCTkyJbRhal4voLZxmdRSssQ",
+    "tab": "videos",
+    "url": "https://www.youtube.com/@lovelive_series/videos",
+    "listing_count": 2215,
+    "csv_count": 2215,
+    "missing_detail_count": 0,
+    "missing_detail_ids": [],
+    "excluded_live_or_upcoming": []
+  },
+  "quality": {
+    "rows": 2215,
+    "columns": [
+      "video_id",
+      "title",
+      "publish_date",
+      "duration_sec",
+      "views",
+      "likes",
+      "comments",
+      "url"
+    ],
+    "blank_cells": 3,
+    "blank_by_field": {
+      "video_id": 0,
+      "title": 0,
+      "publish_date": 0,
+      "duration_sec": 0,
+      "views": 0,
+      "likes": 0,
+      "comments": 3,
+      "url": 0
+    },
+    "duplicate_video_ids": 0,
+    "duplicate_titles": 5,
+    "date_min": "2018-05-16",
+    "date_max": "2026-12-15",
+    "zero_views": 0,
+    "zero_likes": 0,
+    "zero_comments": 0
+  },
+  "descriptive": {
+    "duration_sec": {
+      "count": 2215,
+      "missing": 0,
+      "min": 13.0,
+      "p1": 15.0,
+      "p5": 19.700000000000003,
+      "q1": 80.0,
+      "median": 174.0,
+      "mean": 623.2690744920993,
+      "q3": 657.5,
+      "p95": 2443.0,
+      "p99": 3694.4800000000023,
+      "max": 23817.0,
+      "std": 1038.926070150037,
+      "skew": 6.571491161565961,
+      "sum": 1380541.0
+    },
+    "views": {
+      "count": 2215,
+      "missing": 0,
+      "min": 2754.0,
+      "p1": 10850.54,
+      "p5": 15080.6,
+      "q1": 26836.5,
+      "median": 49893.0,
+      "mean": 248628.9625282167,
+      "q3": 145162.0,
+      "p95": 992567.8999999961,
+      "p99": 3731450.920000004,
+      "max": 19839416.0,
+      "std": 897754.0317859898,
+      "skew": 11.600688502978391,
+      "sum": 550713152.0
+    },
+    "likes": {
+      "count": 2215,
+      "missing": 0,
+      "min": 146.0,
+      "p1": 420.28,
+      "p5": 613.7,
+      "q1": 985.0,
+      "median": 1936.0,
+      "mean": 4798.467268623025,
+      "q3": 4093.5,
+      "p95": 16955.8,
+      "p99": 45481.980000000054,
+      "max": 246032.0,
+      "std": 12587.92168233732,
+      "skew": 11.005617613362132,
+      "sum": 10628605.0
+    },
+    "comments": {
+      "count": 2212,
+      "missing": 3,
+      "min": 5.0,
+      "p1": 17.0,
+      "p5": 26.0,
+      "q1": 58.75,
+      "median": 122.0,
+      "mean": 297.5271247739602,
+      "q3": 271.25,
+      "p95": 1100.0,
+      "p99": 2888.9999999999873,
+      "max": 14000.0,
+      "std": 673.0478733259347,
+      "skew": 9.201845493441533,
+      "sum": 658130.0
+    },
+    "views_per_day": {
+      "count": 2215,
+      "missing": 0,
+      "min": 2.749598715890851,
+      "p1": 6.776150892805349,
+      "p5": 11.299914375367885,
+      "q1": 20.04409097789888,
+      "median": 43.034336782690495,
+      "mean": 308.08493337356896,
+      "q3": 108.45275395297276,
+      "p95": 1030.388077196795,
+      "p99": 4438.072136752204,
+      "max": 57449.5,
+      "std": 1989.6561152935735,
+      "skew": 19.001886437477665,
+      "sum": 682408.1274224552
+    },
+    "like_rate_pct": {
+      "count": 2215,
+      "missing": 0,
+      "min": 0.07308580577234038,
+      "p1": 0.3828629671244514,
+      "p5": 1.3871473925263287,
+      "q1": 2.568675379206409,
+      "median": 3.4567295905859283,
+      "mean": 3.5045565419077676,
+      "q3": 4.242098576953828,
+      "p95": 6.0041581598241685,
+      "p99": 7.496448807238851,
+      "max": 9.834868689471536,
+      "std": 1.391082674820083,
+      "skew": 0.5634879161705162,
+      "sum": 7762.592740325706
+    },
+    "comment_rate_pct": {
+      "count": 2212,
+      "missing": 3,
+      "min": 0.0024770335046748015,
+      "p1": 0.017355270245114966,
+      "p5": 0.06071474224239604,
+      "q1": 0.1291321470382026,
+      "median": 0.20255430988554565,
+      "mean": 0.23750931227121355,
+      "q3": 0.30579886874473666,
+      "p95": 0.498716059128247,
+      "p99": 0.8150803472714644,
+      "max": 1.794482781122041,
+      "std": 0.16652597752176387,
+      "skew": 3.1758202293957467,
+      "sum": 525.3705987439243
+    },
+    "engagement_per_1000_views": {
+      "count": 2215,
+      "missing": 0,
+      "min": 0.7556283927701518,
+      "p1": 4.047977138356016,
+      "p5": 14.73481220606533,
+      "q1": 27.22262055617984,
+      "median": 36.885919835560124,
+      "mean": 37.41744171137531,
+      "q3": 45.47576117869161,
+      "p95": 64.0732650866213,
+      "p99": 79.81858222537103,
+      "max": 110.63153600034357,
+      "std": 14.918975842936135,
+      "skew": 0.5519759781803978,
+      "sum": 82879.63339069631
+    },
+    "title_len": {
+      "count": 2215,
+      "missing": 0,
+      "min": 13.0,
+      "p1": 18.0,
+      "p5": 25.0,
+      "q1": 39.0,
+      "median": 55.0,
+      "mean": 57.06455981941309,
+      "q3": 77.0,
+      "p95": 93.0,
+      "p99": 100.0,
+      "max": 100.0,
+      "std": 21.37174480562964,
+      "skew": 0.12053697511526673,
+      "sum": 126398.0
+    },
+    "age_days": {
+      "count": 2215,
+      "missing": 0,
+      "min": 2.0,
+      "p1": 31.0,
+      "p5": 212.0,
+      "q1": 975.0,
+      "median": 1678.0,
+      "mean": 1581.8433408577878,
+      "q3": 2194.5,
+      "p95": 2830.8999999999965,
+      "p99": 3009.86,
+      "max": 3137.0,
+      "std": 783.6694517993565,
+      "skew": -0.2122306855793776,
+      "sum": 3503783.0
+    }
+  },
+  "correlations": {
+    "views__likes": {
+      "n": 2215,
+      "pearson_raw": 0.9491374048463056,
+      "spearman": 0.9254065657975034,
+      "pearson_log1p": 0.9328847754660637
+    },
+    "views__comments": {
+      "n": 2212,
+      "pearson_raw": 0.829121999525582,
+      "spearman": 0.8429759197738558,
+      "pearson_log1p": 0.8481117478234033
+    },
+    "likes__comments": {
+      "n": 2212,
+      "pearson_raw": 0.911672286929449,
+      "spearman": 0.9280574616287246,
+      "pearson_log1p": 0.9317202447344434
+    },
+    "duration_sec__views": {
+      "n": 2215,
+      "pearson_raw": -0.07178122596949808,
+      "spearman": -0.11830981245432354,
+      "pearson_log1p": -0.10060525873645847
+    },
+    "duration_sec__views_per_day": {
+      "n": 2215,
+      "pearson_raw": -0.03684453612860374,
+      "spearman": 0.0770314673165041,
+      "pearson_log1p": 0.04235830807082617
+    },
+    "age_days__views": {
+      "n": 2215,
+      "pearson_raw": 0.07976785941330738,
+      "spearman": 0.34530344065493507,
+      "pearson_log1p": 0.23064430055697802
+    },
+    "title_len__views": {
+      "n": 2215,
+      "pearson_raw": -0.025832617045036987,
+      "spearman": -0.15308377511146898,
+      "pearson_log1p": -0.0872926785549562
+    }
+  },
+  "concentration": {
+    "top_10_share_pct": 18.36446916742602,
+    "top_20_share_pct": 26.310333514606164,
+    "top_50_share_pct": 42.093169040567965,
+    "top_100_share_pct": 57.240347148999994,
+    "top_1pct_share_pct": 27.672790353116532,
+    "top_10pct_share_pct": 71.66266314264455
+  },
+  "log_views_outliers": {
+    "method": "log10(views) > Q3 + 1.5*IQR",
+    "threshold_views": 1826179.9686446206,
+    "count": 67
+  },
+  "yearly": [
+    {
+      "year": 2018,
+      "count": 76,
+      "total_views": 23896280,
+      "median_views": 93998.5,
+      "mean_views": 314424.7368421053,
+      "median_views_per_day": 31.682869613121607,
+      "median_duration_sec": 88.0,
+      "median_like_rate_pct": 2.8993869730449955,
+      "median_comment_rate_pct": 0.2262048898123097,
+      "total_likes": 512132,
+      "total_comments": 44651
+    },
+    {
+      "year": 2019,
+      "count": 142,
+      "total_views": 83089294,
+      "median_views": 128182.0,
+      "mean_views": 585135.8732394367,
+      "median_views_per_day": 45.97419459868639,
+      "median_duration_sec": 120.0,
+      "median_like_rate_pct": 2.519674984060841,
+      "median_comment_rate_pct": 0.1825893723505161,
+      "total_likes": 1412255,
+      "total_comments": 95879
+    },
+    {
+      "year": 2020,
+      "count": 354,
+      "total_views": 115768477,
+      "median_views": 69646.5,
+      "mean_views": 327029.59604519774,
+      "median_views_per_day": 29.489021709721108,
+      "median_duration_sec": 113.0,
+      "median_like_rate_pct": 3.416701418346525,
+      "median_comment_rate_pct": 0.23313570473170422,
+      "total_likes": 2265034,
+      "total_comments": 147106
+    },
+    {
+      "year": 2021,
+      "count": 416,
+      "total_views": 91389749,
+      "median_views": 76648.5,
+      "mean_views": 219686.89663461538,
+      "median_views_per_day": 38.62973787062397,
+      "median_duration_sec": 178.0,
+      "median_like_rate_pct": 3.3938872836029503,
+      "median_comment_rate_pct": 0.21114091462033796,
+      "total_likes": 2084045,
+      "total_comments": 136158
+    },
+    {
+      "year": 2022,
+      "count": 337,
+      "total_views": 84091286,
+      "median_views": 59397.0,
+      "mean_views": 249529.03857566766,
+      "median_views_per_day": 36.81829814459373,
+      "median_duration_sec": 165.0,
+      "median_like_rate_pct": 3.2360430205601793,
+      "median_comment_rate_pct": 0.174278186409046,
+      "total_likes": 1626011,
+      "total_comments": 86197
+    },
+    {
+      "year": 2023,
+      "count": 267,
+      "total_views": 44735428,
+      "median_views": 34477.0,
+      "mean_views": 167548.41947565542,
+      "median_views_per_day": 26.19113372093023,
+      "median_duration_sec": 239.0,
+      "median_like_rate_pct": 3.442208591630623,
+      "median_comment_rate_pct": 0.17166488932816606,
+      "total_likes": 755033,
+      "total_comments": 40512
+    },
+    {
+      "year": 2024,
+      "count": 244,
+      "total_views": 22137582,
+      "median_views": 23664.5,
+      "mean_views": 90727.79508196721,
+      "median_views_per_day": 27.569343803381134,
+      "median_duration_sec": 364.5,
+      "median_like_rate_pct": 3.686778318919412,
+      "median_comment_rate_pct": 0.19746135725979336,
+      "total_likes": 535864,
+      "total_comments": 35511
+    },
+    {
+      "year": 2025,
+      "count": 197,
+      "total_views": 72054007,
+      "median_views": 30453.0,
+      "mean_views": 365756.3807106599,
+      "median_views_per_day": 60.391447368421055,
+      "median_duration_sec": 325.0,
+      "median_like_rate_pct": 3.7270548057662625,
+      "median_comment_rate_pct": 0.23301382195625694,
+      "total_likes": 1114662,
+      "total_comments": 50390
+    },
+    {
+      "year": 2026,
+      "count": 182,
+      "total_views": 13551049,
+      "median_views": 30510.5,
+      "mean_views": 74456.31318681319,
+      "median_views_per_day": 222.530494486679,
+      "median_duration_sec": 398.0,
+      "median_like_rate_pct": 3.789557735936828,
+      "median_comment_rate_pct": 0.23189945719966393,
+      "total_likes": 323569,
+      "total_comments": 21726
+    }
+  ],
+  "monthly": [
+    {
+      "month": "2018-05",
+      "count": 5,
+      "total_views": 1395009,
+      "median_views": 284341.0
+    },
+    {
+      "month": "2018-06",
+      "count": 5,
+      "total_views": 3628383,
+      "median_views": 304296.0
+    },
+    {
+      "month": "2018-07",
+      "count": 2,
+      "total_views": 2398196,
+      "median_views": 1199098.0
+    },
+    {
+      "month": "2018-08",
+      "count": 3,
+      "total_views": 178608,
+      "median_views": 57126.0
+    },
+    {
+      "month": "2018-09",
+      "count": 9,
+      "total_views": 6943467,
+      "median_views": 85747.0
+    },
+    {
+      "month": "2018-10",
+      "count": 15,
+      "total_views": 2658493,
+      "median_views": 70854.0
+    },
+    {
+      "month": "2018-11",
+      "count": 17,
+      "total_views": 4391032,
+      "median_views": 102068.0
+    },
+    {
+      "month": "2018-12",
+      "count": 20,
+      "total_views": 2303092,
+      "median_views": 64953.5
+    },
+    {
+      "month": "2019-01",
+      "count": 24,
+      "total_views": 14229059,
+      "median_views": 128967.5
+    },
+    {
+      "month": "2019-02",
+      "count": 7,
+      "total_views": 3468193,
+      "median_views": 54476.0
+    },
+    {
+      "month": "2019-03",
+      "count": 17,
+      "total_views": 2066637,
+      "median_views": 130595.0
+    },
+    {
+      "month": "2019-04",
+      "count": 6,
+      "total_views": 4160832,
+      "median_views": 91311.0
+    },
+    {
+      "month": "2019-05",
+      "count": 11,
+      "total_views": 963453,
+      "median_views": 54085.0
+    },
+    {
+      "month": "2019-06",
+      "count": 5,
+      "total_views": 1619571,
+      "median_views": 284673.0
+    },
+    {
+      "month": "2019-07",
+      "count": 5,
+      "total_views": 1276551,
+      "median_views": 203296.0
+    },
+    {
+      "month": "2019-08",
+      "count": 6,
+      "total_views": 3093821,
+      "median_views": 92647.0
+    },
+    {
+      "month": "2019-09",
+      "count": 12,
+      "total_views": 3551512,
+      "median_views": 177275.5
+    },
+    {
+      "month": "2019-10",
+      "count": 18,
+      "total_views": 40923116,
+      "median_views": 2335649.5
+    },
+    {
+      "month": "2019-11",
+      "count": 7,
+      "total_views": 2888258,
+      "median_views": 323726.0
+    },
+    {
+      "month": "2019-12",
+      "count": 24,
+      "total_views": 4848291,
+      "median_views": 69015.5
+    },
+    {
+      "month": "2020-01",
+      "count": 22,
+      "total_views": 3247441,
+      "median_views": 69861.5
+    },
+    {
+      "month": "2020-02",
+      "count": 40,
+      "total_views": 4623973,
+      "median_views": 25145.0
+    },
+    {
+      "month": "2020-03",
+      "count": 28,
+      "total_views": 2537318,
+      "median_views": 30890.5
+    },
+    {
+      "month": "2020-04",
+      "count": 12,
+      "total_views": 685073,
+      "median_views": 34629.0
+    },
+    {
+      "month": "2020-05",
+      "count": 21,
+      "total_views": 3689880,
+      "median_views": 37449.0
+    },
+    {
+      "month": "2020-06",
+      "count": 40,
+      "total_views": 20164553,
+      "median_views": 143713.5
+    },
+    {
+      "month": "2020-07",
+      "count": 35,
+      "total_views": 3315236,
+      "median_views": 44984.0
+    },
+    {
+      "month": "2020-08",
+      "count": 24,
+      "total_views": 4341491,
+      "median_views": 105313.5
+    },
+    {
+      "month": "2020-09",
+      "count": 37,
+      "total_views": 22468692,
+      "median_views": 131828.0
+    },
+    {
+      "month": "2020-10",
+      "count": 43,
+      "total_views": 21660577,
+      "median_views": 121622.0
+    },
+    {
+      "month": "2020-11",
+      "count": 25,
+      "total_views": 21972232,
+      "median_views": 142966.0
+    },
+    {
+      "month": "2020-12",
+      "count": 27,
+      "total_views": 7062011,
+      "median_views": 107473.0
+    },
+    {
+      "month": "2021-01",
+      "count": 29,
+      "total_views": 7775787,
+      "median_views": 72537.0
+    },
+    {
+      "month": "2021-02",
+      "count": 23,
+      "total_views": 2722181,
+      "median_views": 91491.0
+    },
+    {
+      "month": "2021-03",
+      "count": 33,
+      "total_views": 3683613,
+      "median_views": 56584.0
+    },
+    {
+      "month": "2021-04",
+      "count": 27,
+      "total_views": 5482372,
+      "median_views": 125895.0
+    },
+    {
+      "month": "2021-05",
+      "count": 24,
+      "total_views": 11756871,
+      "median_views": 139209.0
+    },
+    {
+      "month": "2021-06",
+      "count": 36,
+      "total_views": 8317621,
+      "median_views": 52395.5
+    },
+    {
+      "month": "2021-07",
+      "count": 34,
+      "total_views": 11835621,
+      "median_views": 90658.0
+    },
+    {
+      "month": "2021-08",
+      "count": 36,
+      "total_views": 8567278,
+      "median_views": 81417.5
+    },
+    {
+      "month": "2021-09",
+      "count": 40,
+      "total_views": 9329093,
+      "median_views": 77145.0
+    },
+    {
+      "month": "2021-10",
+      "count": 35,
+      "total_views": 10729769,
+      "median_views": 80317.0
+    },
+    {
+      "month": "2021-11",
+      "count": 37,
+      "total_views": 5212409,
+      "median_views": 95797.0
+    },
+    {
+      "month": "2021-12",
+      "count": 62,
+      "total_views": 5977134,
+      "median_views": 46657.5
+    },
+    {
+      "month": "2022-01",
+      "count": 15,
+      "total_views": 1126847,
+      "median_views": 58836.0
+    },
+    {
+      "month": "2022-02",
+      "count": 31,
+      "total_views": 2251522,
+      "median_views": 37743.0
+    },
+    {
+      "month": "2022-03",
+      "count": 31,
+      "total_views": 4148744,
+      "median_views": 96418.0
+    },
+    {
+      "month": "2022-04",
+      "count": 32,
+      "total_views": 18277489,
+      "median_views": 120413.0
+    },
+    {
+      "month": "2022-05",
+      "count": 32,
+      "total_views": 19969908,
+      "median_views": 97614.5
+    },
+    {
+      "month": "2022-06",
+      "count": 31,
+      "total_views": 6339779,
+      "median_views": 69597.0
+    },
+    {
+      "month": "2022-07",
+      "count": 30,
+      "total_views": 11186462,
+      "median_views": 70127.0
+    },
+    {
+      "month": "2022-08",
+      "count": 20,
+      "total_views": 5309323,
+      "median_views": 76735.5
+    },
+    {
+      "month": "2022-09",
+      "count": 40,
+      "total_views": 7701057,
+      "median_views": 53965.0
+    },
+    {
+      "month": "2022-10",
+      "count": 28,
+      "total_views": 3173394,
+      "median_views": 48230.0
+    },
+    {
+      "month": "2022-11",
+      "count": 24,
+      "total_views": 2529122,
+      "median_views": 41795.5
+    },
+    {
+      "month": "2022-12",
+      "count": 23,
+      "total_views": 2077639,
+      "median_views": 48594.0
+    },
+    {
+      "month": "2023-01",
+      "count": 16,
+      "total_views": 2078617,
+      "median_views": 52352.5
+    },
+    {
+      "month": "2023-02",
+      "count": 15,
+      "total_views": 5375937,
+      "median_views": 65768.0
+    },
+    {
+      "month": "2023-03",
+      "count": 41,
+      "total_views": 2995225,
+      "median_views": 35141.0
+    },
+    {
+      "month": "2023-04",
+      "count": 22,
+      "total_views": 949965,
+      "median_views": 28125.0
+    },
+    {
+      "month": "2023-05",
+      "count": 17,
+      "total_views": 640651,
+      "median_views": 24378.0
+    },
+    {
+      "month": "2023-06",
+      "count": 26,
+      "total_views": 8565012,
+      "median_views": 113432.0
+    },
+    {
+      "month": "2023-07",
+      "count": 23,
+      "total_views": 7373407,
+      "median_views": 27187.0
+    },
+    {
+      "month": "2023-08",
+      "count": 26,
+      "total_views": 4864831,
+      "median_views": 25407.0
+    },
+    {
+      "month": "2023-09",
+      "count": 16,
+      "total_views": 4028430,
+      "median_views": 23538.0
+    },
+    {
+      "month": "2023-10",
+      "count": 13,
+      "total_views": 2130529,
+      "median_views": 19563.0
+    },
+    {
+      "month": "2023-11",
+      "count": 20,
+      "total_views": 2226374,
+      "median_views": 30429.5
+    },
+    {
+      "month": "2023-12",
+      "count": 32,
+      "total_views": 3506450,
+      "median_views": 53059.0
+    },
+    {
+      "month": "2024-01",
+      "count": 18,
+      "total_views": 639317,
+      "median_views": 18506.5
+    },
+    {
+      "month": "2024-02",
+      "count": 14,
+      "total_views": 583477,
+      "median_views": 18953.5
+    },
+    {
+      "month": "2024-03",
+      "count": 30,
+      "total_views": 2596744,
+      "median_views": 22674.0
+    },
+    {
+      "month": "2024-04",
+      "count": 16,
+      "total_views": 3117622,
+      "median_views": 83695.5
+    },
+    {
+      "month": "2024-05",
+      "count": 10,
+      "total_views": 729623,
+      "median_views": 22051.5
+    },
+    {
+      "month": "2024-06",
+      "count": 23,
+      "total_views": 1182001,
+      "median_views": 25373.0
+    },
+    {
+      "month": "2024-07",
+      "count": 18,
+      "total_views": 1639667,
+      "median_views": 18723.0
+    },
+    {
+      "month": "2024-08",
+      "count": 15,
+      "total_views": 1342562,
+      "median_views": 24517.0
+    },
+    {
+      "month": "2024-09",
+      "count": 42,
+      "total_views": 3068313,
+      "median_views": 18409.5
+    },
+    {
+      "month": "2024-10",
+      "count": 18,
+      "total_views": 1182802,
+      "median_views": 37645.5
+    },
+    {
+      "month": "2024-11",
+      "count": 18,
+      "total_views": 4459377,
+      "median_views": 31076.0
+    },
+    {
+      "month": "2024-12",
+      "count": 22,
+      "total_views": 1596077,
+      "median_views": 40325.5
+    },
+    {
+      "month": "2025-01",
+      "count": 15,
+      "total_views": 452732,
+      "median_views": 22587.0
+    },
+    {
+      "month": "2025-02",
+      "count": 16,
+      "total_views": 972880,
+      "median_views": 23234.0
+    },
+    {
+      "month": "2025-03",
+      "count": 15,
+      "total_views": 794778,
+      "median_views": 25698.0
+    },
+    {
+      "month": "2025-04",
+      "count": 14,
+      "total_views": 612393,
+      "median_views": 34580.0
+    },
+    {
+      "month": "2025-05",
+      "count": 10,
+      "total_views": 16864567,
+      "median_views": 36936.0
+    },
+    {
+      "month": "2025-06",
+      "count": 18,
+      "total_views": 948531,
+      "median_views": 34927.0
+    },
+    {
+      "month": "2025-07",
+      "count": 13,
+      "total_views": 677137,
+      "median_views": 29654.0
+    },
+    {
+      "month": "2025-08",
+      "count": 14,
+      "total_views": 15558614,
+      "median_views": 28105.5
+    },
+    {
+      "month": "2025-09",
+      "count": 23,
+      "total_views": 22418765,
+      "median_views": 40183.0
+    },
+    {
+      "month": "2025-10",
+      "count": 19,
+      "total_views": 4046058,
+      "median_views": 55214.0
+    },
+    {
+      "month": "2025-11",
+      "count": 19,
+      "total_views": 1412950,
+      "median_views": 29772.0
+    },
+    {
+      "month": "2025-12",
+      "count": 21,
+      "total_views": 7294602,
+      "median_views": 26727.0
+    },
+    {
+      "month": "2026-01",
+      "count": 19,
+      "total_views": 1943571,
+      "median_views": 23456.0
+    },
+    {
+      "month": "2026-02",
+      "count": 26,
+      "total_views": 2101524,
+      "median_views": 24811.0
+    },
+    {
+      "month": "2026-03",
+      "count": 10,
+      "total_views": 227072,
+      "median_views": 18502.0
+    },
+    {
+      "month": "2026-04",
+      "count": 9,
+      "total_views": 231785,
+      "median_views": 22328.0
+    },
+    {
+      "month": "2026-05",
+      "count": 12,
+      "total_views": 1515502,
+      "median_views": 20195.0
+    },
+    {
+      "month": "2026-06",
+      "count": 21,
+      "total_views": 650661,
+      "median_views": 15684.0
+    },
+    {
+      "month": "2026-07",
+      "count": 11,
+      "total_views": 373312,
+      "median_views": 25967.0
+    },
+    {
+      "month": "2026-08",
+      "count": 15,
+      "total_views": 533304,
+      "median_views": 38767.0
+    },
+    {
+      "month": "2026-09",
+      "count": 9,
+      "total_views": 400841,
+      "median_views": 33835.0
+    },
+    {
+      "month": "2026-10",
+      "count": 17,
+      "total_views": 2005087,
+      "median_views": 50816.0
+    },
+    {
+      "month": "2026-11",
+      "count": 23,
+      "total_views": 3071101,
+      "median_views": 68966.0
+    },
+    {
+      "month": "2026-12",
+      "count": 10,
+      "total_views": 497289,
+      "median_views": 39894.5
+    }
+  ],
+  "weekday": [
+    {
+      "weekday": "Monday",
+      "count": 219,
+      "median_views": 59423.0,
+      "median_views_per_day": 38.694822888283376,
+      "median_like_rate_pct": 3.553411806354544
+    },
+    {
+      "weekday": "Tuesday",
+      "count": 598,
+      "median_views": 34239.0,
+      "median_views_per_day": 30.573225820250673,
+      "median_like_rate_pct": 3.3006413615826498
+    },
+    {
+      "weekday": "Wednesday",
+      "count": 263,
+      "median_views": 59307.0,
+      "median_views_per_day": 40.524307692307694,
+      "median_like_rate_pct": 3.6037377610662302
+    },
+    {
+      "weekday": "Thursday",
+      "count": 227,
+      "median_views": 56809.0,
+      "median_views_per_day": 54.0851948051948,
+      "median_like_rate_pct": 3.633150733345114
+    },
+    {
+      "weekday": "Friday",
+      "count": 356,
+      "median_views": 58797.0,
+      "median_views_per_day": 53.94785767154845,
+      "median_like_rate_pct": 3.4875575450964655
+    },
+    {
+      "weekday": "Saturday",
+      "count": 242,
+      "median_views": 70586.0,
+      "median_views_per_day": 48.92398247227689,
+      "median_like_rate_pct": 3.3816387379199453
+    },
+    {
+      "weekday": "Sunday",
+      "count": 310,
+      "median_views": 77047.5,
+      "median_views_per_day": 53.72849880431756,
+      "median_like_rate_pct": 3.565199881649232
+    }
+  ],
+  "duration_bins": [
+    {
+      "bin": "≤1分",
+      "count": 480,
+      "share_pct": 21.670428893905193,
+      "median_views": 41656.0,
+      "median_views_per_day": 24.696994002700166,
+      "median_like_rate_pct": 3.850315288717977,
+      "median_comment_rate_pct": 0.23119716783469402
+    },
+    {
+      "bin": "1–2分",
+      "count": 387,
+      "share_pct": 17.47178329571106,
+      "median_views": 83429.0,
+      "median_views_per_day": 59.512460353420934,
+      "median_like_rate_pct": 3.550730422287858,
+      "median_comment_rate_pct": 0.23489835571151005
+    },
+    {
+      "bin": "2–3分",
+      "count": 254,
+      "share_pct": 11.46726862302483,
+      "median_views": 105236.0,
+      "median_views_per_day": 63.947222651240516,
+      "median_like_rate_pct": 3.2531088790271983,
+      "median_comment_rate_pct": 0.21172930618820163
+    },
+    {
+      "bin": "3–5分",
+      "count": 234,
+      "share_pct": 10.564334085778782,
+      "median_views": 93553.0,
+      "median_views_per_day": 67.98870723536223,
+      "median_like_rate_pct": 3.391965183612636,
+      "median_comment_rate_pct": 0.22502614752170935
+    },
+    {
+      "bin": "5–10分",
+      "count": 276,
+      "share_pct": 12.460496613995485,
+      "median_views": 41256.5,
+      "median_views_per_day": 28.354039767701885,
+      "median_like_rate_pct": 3.4620860471650348,
+      "median_comment_rate_pct": 0.21394155692829606
+    },
+    {
+      "bin": "10–20分",
+      "count": 178,
+      "share_pct": 8.036117381489841,
+      "median_views": 126660.0,
+      "median_views_per_day": 89.1359610402419,
+      "median_like_rate_pct": 3.1153157964918003,
+      "median_comment_rate_pct": 0.1939074013002987
+    },
+    {
+      "bin": "20–30分",
+      "count": 44,
+      "share_pct": 1.9864559819413092,
+      "median_views": 85459.5,
+      "median_views_per_day": 139.2277213705286,
+      "median_like_rate_pct": 2.7161157013671056,
+      "median_comment_rate_pct": 0.157203192430455
+    },
+    {
+      "bin": "30–60分",
+      "count": 335,
+      "share_pct": 15.124153498871332,
+      "median_views": 24936.0,
+      "median_views_per_day": 26.7217659137577,
+      "median_like_rate_pct": 3.2340128942324444,
+      "median_comment_rate_pct": 0.16635859519408502
+    },
+    {
+      "bin": ">60分",
+      "count": 27,
+      "share_pct": 1.2189616252821671,
+      "median_views": 57227.0,
+      "median_views_per_day": 31.77123287671233,
+      "median_like_rate_pct": 2.571845064556435,
+      "median_comment_rate_pct": 0.11217469338917141
+    }
+  ],
+  "series_keyword_groups_multilabel": [
+    {
+      "group": "μ's",
+      "count": 44,
+      "share_pct": 1.9864559819413092,
+      "median_views": 149622.0,
+      "total_views": 33267403,
+      "median_views_per_day": 79.1107939173235,
+      "median_like_rate_pct": 3.5285532819184406,
+      "median_duration_sec": 146.0
+    },
+    {
+      "group": "Aqours",
+      "count": 326,
+      "share_pct": 14.71783295711061,
+      "median_views": 96102.0,
+      "total_views": 105936447,
+      "median_views_per_day": 64.48905906252634,
+      "median_like_rate_pct": 3.5116886183040927,
+      "median_duration_sec": 145.0
+    },
+    {
+      "group": "虹ヶ咲",
+      "count": 414,
+      "share_pct": 18.690744920993225,
+      "median_views": 79460.0,
+      "total_views": 127708590,
+      "median_views_per_day": 55.48315952337539,
+      "median_like_rate_pct": 2.985187036248722,
+      "median_duration_sec": 112.0
+    },
+    {
+      "group": "Liella!",
+      "count": 675,
+      "share_pct": 30.474040632054177,
+      "median_views": 37352.0,
+      "total_views": 93020824,
+      "median_views_per_day": 37.04038461538462,
+      "median_like_rate_pct": 3.3253980564191448,
+      "median_duration_sec": 951.0
+    },
+    {
+      "group": "蓮ノ空",
+      "count": 22,
+      "share_pct": 0.9932279909706546,
+      "median_views": 57952.0,
+      "total_views": 1414823,
+      "median_views_per_day": 70.80390393330723,
+      "median_like_rate_pct": 2.9889137944429613,
+      "median_duration_sec": 1813.0
+    },
+    {
+      "group": "イキヅライブ",
+      "count": 2,
+      "share_pct": 0.09029345372460496,
+      "median_views": 268922.0,
+      "total_views": 537844,
+      "median_views_per_day": 3912.526866764275,
+      "median_like_rate_pct": 3.1477411781528124,
+      "median_duration_sec": 204.0
+    }
+  ],
+  "content_keyword_groups_multilabel": [
+    {
+      "group": "MV／Music Video",
+      "count": 108,
+      "share_pct": 4.8758465011286685,
+      "median_views": 234121.0,
+      "total_views": 85406530,
+      "median_views_per_day": 142.13865852976093,
+      "median_like_rate_pct": 2.7332960283310617,
+      "median_duration_sec": 141.0
+    },
+    {
+      "group": "PV／予告／告知",
+      "count": 150,
+      "share_pct": 6.772009029345373,
+      "median_views": 54414.0,
+      "total_views": 23559886,
+      "median_views_per_day": 35.561011328752265,
+      "median_like_rate_pct": 3.76070237327192,
+      "median_duration_sec": 90.0
+    },
+    {
+      "group": "試聴",
+      "count": 332,
+      "share_pct": 14.988713318284425,
+      "median_views": 103165.0,
+      "total_views": 76210653,
+      "median_views_per_day": 82.87014078455161,
+      "median_like_rate_pct": 3.2355753759328145,
+      "median_duration_sec": 219.5
+    },
+    {
+      "group": "ラジオ",
+      "count": 315,
+      "share_pct": 14.221218961625281,
+      "median_views": 23359.0,
+      "total_views": 8980896,
+      "median_views_per_day": 24.86063829787234,
+      "median_like_rate_pct": 3.257778160820477,
+      "median_duration_sec": 2217.0
+    },
+    {
+      "group": "ライブ映像",
+      "count": 14,
+      "share_pct": 0.6320541760722348,
+      "median_views": 464361.5,
+      "total_views": 9325634,
+      "median_views_per_day": 342.889129232652,
+      "median_like_rate_pct": 1.9144633994661782,
+      "median_duration_sec": 369.0
+    },
+    {
+      "group": "CM",
+      "count": 56,
+      "share_pct": 2.528216704288939,
+      "median_views": 35989.5,
+      "total_views": 4397619,
+      "median_views_per_day": 31.145960476670147,
+      "median_like_rate_pct": 3.978671592178081,
+      "median_duration_sec": 15.0
+    },
+    {
+      "group": "ダンス／振付",
+      "count": 48,
+      "share_pct": 2.167042889390519,
+      "median_views": 615052.5,
+      "total_views": 61473316,
+      "median_views_per_day": 531.2697905417895,
+      "median_like_rate_pct": 2.017975681114824,
+      "median_duration_sec": 116.0
+    },
+    {
+      "group": "ゲーム",
+      "count": 377,
+      "share_pct": 17.020316027088036,
+      "median_views": 41964.0,
+      "total_views": 75999248,
+      "median_views_per_day": 22.821800367421922,
+      "median_like_rate_pct": 3.5469597487867546,
+      "median_duration_sec": 125.0
+    }
+  ],
+  "top_views": [
+    {
+      "video_id": "nb6_sKQXQ04",
+      "title": "#AiScReam 「愛♡スクリ～ム！」TOPPING LIVE スペシャルVer.",
+      "publish_date": "2025-09-08",
+      "duration_sec": 377,
+      "views": 19839416,
+      "likes": 206549,
+      "comments": 6400.0,
+      "views_per_day": 42665.41075268817,
+      "like_rate_pct": 1.0411042341165688,
+      "comment_rate_pct": 0.032259014075817556,
+      "url": "https://www.youtube.com/watch?v=nb6_sKQXQ04"
+    },
+    {
+      "video_id": "L1mFVp9IM9c",
+      "title": "#AiScReam 『愛♡スクリ～ム！』Official Lyric Video",
+      "publish_date": "2025-05-29",
+      "duration_sec": 259,
+      "views": 16335764,
+      "likes": 220073,
+      "comments": 7000.0,
+      "views_per_day": 28810.871252204586,
+      "like_rate_pct": 1.3471852311284613,
+      "comment_rate_pct": 0.04285076596356314,
+      "url": "https://www.youtube.com/watch?v=L1mFVp9IM9c"
+    },
+    {
+      "video_id": "8Yy7Jzle338",
+      "title": "#AiScReam 『愛♡スクリ～ム！』Music Video",
+      "publish_date": "2025-08-31",
+      "duration_sec": 262,
+      "views": 13749728,
+      "likes": 246032,
+      "comments": 9300.0,
+      "views_per_day": 29069.19238900634,
+      "like_rate_pct": 1.789359033138692,
+      "comment_rate_pct": 0.06763770163307958,
+      "url": "https://www.youtube.com/watch?v=8Yy7Jzle338"
+    },
+    {
+      "video_id": "Ksf_gq6fZZM",
+      "title": "【YouTube限定公開】コットンキャンディえいえいおー！ Special MV",
+      "publish_date": "2020-09-21",
+      "duration_sec": 274,
+      "views": 11111413,
+      "likes": 197519,
+      "comments": 14000.0,
+      "views_per_day": 4877.705443371378,
+      "like_rate_pct": 1.777622701991187,
+      "comment_rate_pct": 0.1259965766730118,
+      "url": "https://www.youtube.com/watch?v=Ksf_gq6fZZM"
+    },
+    {
+      "video_id": "vJ3jNTH2QL0",
+      "title": "【MV Full】µ's 2ndシングル「Snow halation」【スクスタリリース記念！】",
+      "publish_date": "2019-10-19",
+      "duration_sec": 363,
+      "views": 7813939,
+      "likes": 140071,
+      "comments": 9500.0,
+      "views_per_day": 2986.979740061162,
+      "like_rate_pct": 1.7925786213585748,
+      "comment_rate_pct": 0.12157760637752611,
+      "url": "https://www.youtube.com/watch?v=vJ3jNTH2QL0"
+    },
+    {
+      "video_id": "bFEQmHKxK_Q",
+      "title": "【限定公開】ツナガルコネクト / 天王寺璃奈(CV.田中ちえ美)【TVアニメ『ラブライブ！虹ヶ咲学園スクールアイドル同好会』第6話ダンスシーン映像】",
+      "publish_date": "2020-11-09",
+      "duration_sec": 103,
+      "views": 6759630,
+      "likes": 102043,
+      "comments": 4000.0,
+      "views_per_day": 3032.584118438762,
+      "like_rate_pct": 1.5095944600518076,
+      "comment_rate_pct": 0.05917483649252992,
+      "url": "https://www.youtube.com/watch?v=bFEQmHKxK_Q"
+    },
+    {
+      "video_id": "6MtVoB9qhIs",
+      "title": "劇場版公開記念！劇場版挿入歌「Hop? Stop? Nonstop!」スペシャルムービー",
+      "publish_date": "2019-01-04",
+      "duration_sec": 182,
+      "views": 6631401,
+      "likes": 82916,
+      "comments": 6600.0,
+      "views_per_day": 2283.5402892561983,
+      "like_rate_pct": 1.250354186091295,
+      "comment_rate_pct": 0.0995264801510269,
+      "url": "https://www.youtube.com/watch?v=6MtVoB9qhIs"
+    },
+    {
+      "video_id": "BlKZfUWN69M",
+      "title": "Aqours「DREAMY COLOR」Promotion Video",
+      "publish_date": "2021-05-15",
+      "duration_sec": 302,
+      "views": 6603537,
+      "likes": 56562,
+      "comments": 5600.0,
+      "views_per_day": 3233.8574926542606,
+      "like_rate_pct": 0.8565409719064193,
+      "comment_rate_pct": 0.08480303812941459,
+      "url": "https://www.youtube.com/watch?v=BlKZfUWN69M"
+    },
+    {
+      "video_id": "xOR3GvjFuzM",
+      "title": "「ラブライブ！」TVアニメ1期 アニメーションPV集 前編【スクスタリリース記念！】",
+      "publish_date": "2019-10-24",
+      "duration_sec": 518,
+      "views": 6367230,
+      "likes": 94773,
+      "comments": 3500.0,
+      "views_per_day": 2438.6173879739563,
+      "like_rate_pct": 1.4884494513312696,
+      "comment_rate_pct": 0.05496895824400877,
+      "url": "https://www.youtube.com/watch?v=xOR3GvjFuzM"
+    },
+    {
+      "video_id": "b8Al42dYh0I",
+      "title": "【試聴動画】ラブライブ！サンシャイン!! × 初音ミクコラボ アニメーションPV付きシングル 「BANZAI! digital trippers」",
+      "publish_date": "2022-05-04",
+      "duration_sec": 111,
+      "views": 5923489,
+      "likes": 57199,
+      "comments": 2300.0,
+      "views_per_day": 3509.1759478672984,
+      "like_rate_pct": 0.9656302223233638,
+      "comment_rate_pct": 0.03882846747921706,
+      "url": "https://www.youtube.com/watch?v=b8Al42dYh0I"
+    },
+    {
+      "video_id": "Z2P818AAOn8",
+      "title": "【限定公開】Eutopia / 鐘 嵐珠(CV.法元明菜)【『ラブライブ！虹ヶ咲学園スクールアイドル同好会』TVアニメ2期 第1話ダンスシーン映像】",
+      "publish_date": "2022-04-02",
+      "duration_sec": 100,
+      "views": 5076044,
+      "likes": 73359,
+      "comments": 3900.0,
+      "views_per_day": 2951.188372093023,
+      "like_rate_pct": 1.4452002386110128,
+      "comment_rate_pct": 0.07683148530627394,
+      "url": "https://www.youtube.com/watch?v=Z2P818AAOn8"
+    },
+    {
+      "video_id": "G6G5NopjVfU",
+      "title": "【限定公開】Butterfly / 近江彼方(CV.鬼頭明里)【TVアニメ『ラブライブ！虹ヶ咲学園スクールアイドル同好会』第7話ダンスシーン映像】",
+      "publish_date": "2020-11-16",
+      "duration_sec": 88,
+      "views": 5058004,
+      "likes": 73101,
+      "comments": 3100.0,
+      "views_per_day": 2276.3294329432943,
+      "like_rate_pct": 1.4452538985734293,
+      "comment_rate_pct": 0.06128899858521267,
+      "url": "https://www.youtube.com/watch?v=G6G5NopjVfU"
+    },
+    {
+      "video_id": "gmpCJnMfMR4",
+      "title": "【限定公開】Tiny Stars / 澁谷かのん、唐 可可【TVアニメ『ラブライブ！スーパースター!!』第3話挿入歌】",
+      "publish_date": "2021-08-10",
+      "duration_sec": 168,
+      "views": 4694752,
+      "likes": 55896,
+      "comments": 2900.0,
+      "views_per_day": 2401.407672634271,
+      "like_rate_pct": 1.1906060213617247,
+      "comment_rate_pct": 0.06177110100810437,
+      "url": "https://www.youtube.com/watch?v=gmpCJnMfMR4"
+    },
+    {
+      "video_id": "NeaeJ0u3kR0",
+      "title": "【MV Full】µ's 6thシングル「Music S.T.A.R.T!!」【スクスタリリース記念！】",
+      "publish_date": "2019-10-23",
+      "duration_sec": 331,
+      "views": 4682435,
+      "likes": 59571,
+      "comments": 2500.0,
+      "views_per_day": 1792.6627105666157,
+      "like_rate_pct": 1.2722226790120952,
+      "comment_rate_pct": 0.05339102411458996,
+      "url": "https://www.youtube.com/watch?v=NeaeJ0u3kR0"
+    },
+    {
+      "video_id": "_oZ3EcOO5xU",
+      "title": "【限定公開】ノンフィクション!! / Liella!【TVアニメ『ラブライブ！スーパースター!!』第10話挿入歌】",
+      "publish_date": "2021-10-05",
+      "duration_sec": 117,
+      "views": 4554779,
+      "likes": 71010,
+      "comments": 2500.0,
+      "views_per_day": 2398.5144813059505,
+      "like_rate_pct": 1.559021853749655,
+      "comment_rate_pct": 0.054887405074977295,
+      "url": "https://www.youtube.com/watch?v=_oZ3EcOO5xU"
+    },
+    {
+      "video_id": "mefHQA2fGzg",
+      "title": "【限定公開】虹色Passions！ / 虹ヶ咲学園スクールアイドル同好会 【TVアニメ『ラブライブ！虹ヶ咲学園スクールアイドル同好会』オープニング映像】",
+      "publish_date": "2020-10-12",
+      "duration_sec": 90,
+      "views": 4197918,
+      "likes": 44095,
+      "comments": 2300.0,
+      "views_per_day": 1859.9548072662826,
+      "like_rate_pct": 1.0504016514853316,
+      "comment_rate_pct": 0.05478906448387034,
+      "url": "https://www.youtube.com/watch?v=mefHQA2fGzg"
+    },
+    {
+      "video_id": "3WOzeKu2hjw",
+      "title": "【MV Full】µ's 5thシングル「Wonderful Rush」【スクスタリリース記念！】",
+      "publish_date": "2019-10-22",
+      "duration_sec": 379,
+      "views": 3986717,
+      "likes": 55305,
+      "comments": 2700.0,
+      "views_per_day": 1525.7240719479526,
+      "like_rate_pct": 1.3872316495000774,
+      "comment_rate_pct": 0.06772489745321777,
+      "url": "https://www.youtube.com/watch?v=3WOzeKu2hjw"
+    },
+    {
+      "video_id": "eczHnQ2rIq8",
+      "title": "「ラブライブ！スクールアイドルフェスティバルALL STARS」OPムービー",
+      "publish_date": "2018-09-20",
+      "duration_sec": 262,
+      "views": 3908841,
+      "likes": 95453,
+      "comments": 7100.0,
+      "views_per_day": 1298.6182724252492,
+      "like_rate_pct": 2.4419770463930357,
+      "comment_rate_pct": 0.18163951923345054,
+      "url": "https://www.youtube.com/watch?v=eczHnQ2rIq8"
+    },
+    {
+      "video_id": "iMf5iCFz5wY",
+      "title": "Aqours「永久hours」Promotion Video",
+      "publish_date": "2024-11-17",
+      "duration_sec": 330,
+      "views": 3844939,
+      "likes": 29802,
+      "comments": 3100.0,
+      "views_per_day": 5059.130263157895,
+      "like_rate_pct": 0.7750968220822229,
+      "comment_rate_pct": 0.08062546635980442,
+      "url": "https://www.youtube.com/watch?v=iMf5iCFz5wY"
+    },
+    {
+      "video_id": "2He0F-nOYNU",
+      "title": "#AiScReam 「ICE LIMIT」| YTFF Japan 2025",
+      "publish_date": "2025-12-04",
+      "duration_sec": 237,
+      "views": 3754491,
+      "likes": 2744,
+      "comments": 93.0,
+      "views_per_day": 9932.515873015873,
+      "like_rate_pct": 0.07308580577234038,
+      "comment_rate_pct": 0.0024770335046748015,
+      "url": "https://www.youtube.com/watch?v=2He0F-nOYNU"
+    }
+  ],
+  "top_views_per_day": [
+    {
+      "video_id": "WQ-oxD6IuGM",
+      "title": "【本予告】映画『ラブライブ！虹ヶ咲学園スクールアイドル同好会 完結編 最終章』",
+      "publish_date": "2026-12-15",
+      "duration_sec": 62,
+      "views": 114899,
+      "likes": 4091,
+      "comments": 302.0,
+      "views_per_day": 57449.5,
+      "like_rate_pct": 3.5605183683060773,
+      "comment_rate_pct": 0.2628395373327879,
+      "url": "https://www.youtube.com/watch?v=WQ-oxD6IuGM"
+    },
+    {
+      "video_id": "nb6_sKQXQ04",
+      "title": "#AiScReam 「愛♡スクリ～ム！」TOPPING LIVE スペシャルVer.",
+      "publish_date": "2025-09-08",
+      "duration_sec": 377,
+      "views": 19839416,
+      "likes": 206549,
+      "comments": 6400.0,
+      "views_per_day": 42665.41075268817,
+      "like_rate_pct": 1.0411042341165688,
+      "comment_rate_pct": 0.032259014075817556,
+      "url": "https://www.youtube.com/watch?v=nb6_sKQXQ04"
+    },
+    {
+      "video_id": "8Yy7Jzle338",
+      "title": "#AiScReam 『愛♡スクリ～ム！』Music Video",
+      "publish_date": "2025-08-31",
+      "duration_sec": 262,
+      "views": 13749728,
+      "likes": 246032,
+      "comments": 9300.0,
+      "views_per_day": 29069.19238900634,
+      "like_rate_pct": 1.789359033138692,
+      "comment_rate_pct": 0.06763770163307958,
+      "url": "https://www.youtube.com/watch?v=8Yy7Jzle338"
+    },
+    {
+      "video_id": "L1mFVp9IM9c",
+      "title": "#AiScReam 『愛♡スクリ～ム！』Official Lyric Video",
+      "publish_date": "2025-05-29",
+      "duration_sec": 259,
+      "views": 16335764,
+      "likes": 220073,
+      "comments": 7000.0,
+      "views_per_day": 28810.871252204586,
+      "like_rate_pct": 1.3471852311284613,
+      "comment_rate_pct": 0.04285076596356314,
+      "url": "https://www.youtube.com/watch?v=L1mFVp9IM9c"
+    },
+    {
+      "video_id": "VZRgPz3Hd-Y",
+      "title": "【限定公開】SUNNY DAY SONG / ラブライブ！シリーズ 【LoveLive! Series 15th Anniversary ラブライブ！フェス】",
+      "publish_date": "2026-11-15",
+      "duration_sec": 286,
+      "views": 625274,
+      "likes": 17850,
+      "comments": 1100.0,
+      "views_per_day": 19539.8125,
+      "like_rate_pct": 2.8547484782671275,
+      "comment_rate_pct": 0.17592287541141963,
+      "url": "https://www.youtube.com/watch?v=VZRgPz3Hd-Y"
+    },
+    {
+      "video_id": "6b0-tWsAwBA",
+      "title": "【ラブカ】ブースターパック まじかる♡とり～と CM",
+      "publish_date": "2026-11-02",
+      "duration_sec": 15,
+      "views": 673430,
+      "likes": 934,
+      "comments": 26.0,
+      "views_per_day": 14965.111111111111,
+      "like_rate_pct": 0.13869295992159542,
+      "comment_rate_pct": 0.0038608318607724636,
+      "url": "https://www.youtube.com/watch?v=6b0-tWsAwBA"
+    },
+    {
+      "video_id": "T4S-2lR-164",
+      "title": "【特報映像】映画『ラブライブ！虹ヶ咲学園スクールアイドル同好会 完結編 最終章』",
+      "publish_date": "2026-10-16",
+      "duration_sec": 32,
+      "views": 883847,
+      "likes": 5813,
+      "comments": 341.0,
+      "views_per_day": 14255.59677419355,
+      "like_rate_pct": 0.6576930170040742,
+      "comment_rate_pct": 0.038581338172783294,
+      "url": "https://www.youtube.com/watch?v=T4S-2lR-164"
+    },
+    {
+      "video_id": "o1ODLuH8nTM",
+      "title": "【告知】ラブライブ！虹ヶ咲学園スクールアイドル同好会 9thライブ開催決定！",
+      "publish_date": "2026-12-15",
+      "duration_sec": 83,
+      "views": 28437,
+      "likes": 955,
+      "comments": 87.0,
+      "views_per_day": 14218.5,
+      "like_rate_pct": 3.3583008052888843,
+      "comment_rate_pct": 0.30593944508914445,
+      "url": "https://www.youtube.com/watch?v=o1ODLuH8nTM"
+    },
+    {
+      "video_id": "2He0F-nOYNU",
+      "title": "#AiScReam 「ICE LIMIT」| YTFF Japan 2025",
+      "publish_date": "2025-12-04",
+      "duration_sec": 237,
+      "views": 3754491,
+      "likes": 2744,
+      "comments": 93.0,
+      "views_per_day": 9932.515873015873,
+      "like_rate_pct": 0.07308580577234038,
+      "comment_rate_pct": 0.0024770335046748015,
+      "url": "https://www.youtube.com/watch?v=2He0F-nOYNU"
+    },
+    {
+      "video_id": "8r55By_ox3I",
+      "title": "【限定公開】Hyper Glowing！＜コール付きフルサイズver. ＞/ Liella!【LoveLive! Series 15th Anniversary ラブライブ！フェス】",
+      "publish_date": "2026-12-07",
+      "duration_sec": 211,
+      "views": 97300,
+      "likes": 3374,
+      "comments": 215.0,
+      "views_per_day": 9730.0,
+      "like_rate_pct": 3.4676258992805757,
+      "comment_rate_pct": 0.2209660842754368,
+      "url": "https://www.youtube.com/watch?v=8r55By_ox3I"
+    },
+    {
+      "video_id": "t3DW8RMAlTg",
+      "title": "「せーので！はすのそら！特別編！」LoveLive! Series 15th Anniversary ラブライブ！フェス開催記念　Aqours×蓮ノ空スペシャルコラボ！沼津におじゃましますSP！➄",
+      "publish_date": "2026-12-11",
+      "duration_sec": 1252,
+      "views": 57250,
+      "likes": 1495,
+      "comments": 141.0,
+      "views_per_day": 9541.666666666666,
+      "like_rate_pct": 2.611353711790393,
+      "comment_rate_pct": 0.2462882096069869,
+      "url": "https://www.youtube.com/watch?v=t3DW8RMAlTg"
+    },
+    {
+      "video_id": "VOKPpAW0Y8w",
+      "title": "【限定公開】Snow halation / μ's【LoveLive! Series 15th Anniversary ラブライブ！フェス】",
+      "publish_date": "2026-11-20",
+      "duration_sec": 88,
+      "views": 245417,
+      "likes": 5872,
+      "comments": 309.0,
+      "views_per_day": 9089.518518518518,
+      "like_rate_pct": 2.392662285008781,
+      "comment_rate_pct": 0.1259081481722945,
+      "url": "https://www.youtube.com/watch?v=VOKPpAW0Y8w"
+    },
+    {
+      "video_id": "bspjCZZlUWw",
+      "title": "【第303回】ラブライブ！スーパースター!! 結女ランチタイム放送局 リエラジ！／#303 Lovelive! Superstar!! Liella! Radio",
+      "publish_date": "2026-12-15",
+      "duration_sec": 2073,
+      "views": 15033,
+      "likes": 569,
+      "comments": 47.0,
+      "views_per_day": 7516.5,
+      "like_rate_pct": 3.785006319430586,
+      "comment_rate_pct": 0.3126455132042839,
+      "url": "https://www.youtube.com/watch?v=bspjCZZlUWw"
+    },
+    {
+      "video_id": "WpCKSGPy7fQ",
+      "title": "【限定公開】REGAIN AGAIN LLLLOVE / いきづらい部！【LoveLive! Series 15th Anniversary ラブライブ！フェス】",
+      "publish_date": "2026-11-17",
+      "duration_sec": 336,
+      "views": 220827,
+      "likes": 4483,
+      "comments": 344.0,
+      "views_per_day": 7360.9,
+      "like_rate_pct": 2.0300959574689688,
+      "comment_rate_pct": 0.15577805250263782,
+      "url": "https://www.youtube.com/watch?v=WpCKSGPy7fQ"
+    },
+    {
+      "video_id": "c7HvGvqrHAU",
+      "title": "#AiScReam 「愛♡スクリ～ム！」YTFF Japan 2025 スペシャルVer.",
+      "publish_date": "2025-12-04",
+      "duration_sec": 325,
+      "views": 2589706,
+      "likes": 9084,
+      "comments": 371.0,
+      "views_per_day": 6851.074074074074,
+      "like_rate_pct": 0.35077340825560893,
+      "comment_rate_pct": 0.014325950513301511,
+      "url": "https://www.youtube.com/watch?v=c7HvGvqrHAU"
+    },
+    {
+      "video_id": "2ejTFl65cwc",
+      "title": "【限定公開】Just Believe!!! / 虹ヶ咲学園スクールアイドル同好会【LoveLive! Series 15th Anniversary ラブライブ！フェス】",
+      "publish_date": "2026-11-16",
+      "duration_sec": 249,
+      "views": 207600,
+      "likes": 4604,
+      "comments": 223.0,
+      "views_per_day": 6696.774193548387,
+      "like_rate_pct": 2.2177263969171483,
+      "comment_rate_pct": 0.10741811175337186,
+      "url": "https://www.youtube.com/watch?v=2ejTFl65cwc"
+    },
+    {
+      "video_id": "QYruX1D_SWw",
+      "title": "【限定公開】スペシャルコラボメドレー【LoveLive! Series 15th Anniversary ラブライブ！フェス】",
+      "publish_date": "2026-11-23",
+      "duration_sec": 210,
+      "views": 153529,
+      "likes": 3609,
+      "comments": 184.0,
+      "views_per_day": 6397.041666666667,
+      "like_rate_pct": 2.350695959720965,
+      "comment_rate_pct": 0.11984706472392838,
+      "url": "https://www.youtube.com/watch?v=QYruX1D_SWw"
+    },
+    {
+      "video_id": "RrNpnn4vBSg",
+      "title": "【新ストーリー】「あなたの一番になりたい！魅力ディスカバー」近江彼方 第1話",
+      "publish_date": "2026-12-10",
+      "duration_sec": 434,
+      "views": 43925,
+      "likes": 1704,
+      "comments": 134.0,
+      "views_per_day": 6275.0,
+      "like_rate_pct": 3.879339783722254,
+      "comment_rate_pct": 0.30506545247581107,
+      "url": "https://www.youtube.com/watch?v=RrNpnn4vBSg"
+    },
+    {
+      "video_id": "mjyVWs3hu7g",
+      "title": "#AiScReam『NEXT CARD』Official Lyric Video【ラブカテーマソング】",
+      "publish_date": "2026-05-23",
+      "duration_sec": 192,
+      "views": 1106700,
+      "likes": 18893,
+      "comments": 1000.0,
+      "views_per_day": 5320.673076923077,
+      "like_rate_pct": 1.7071473750790638,
+      "comment_rate_pct": 0.09035872413481522,
+      "url": "https://www.youtube.com/watch?v=mjyVWs3hu7g"
+    },
+    {
+      "video_id": "iMf5iCFz5wY",
+      "title": "Aqours「永久hours」Promotion Video",
+      "publish_date": "2024-11-17",
+      "duration_sec": 330,
+      "views": 3844939,
+      "likes": 29802,
+      "comments": 3100.0,
+      "views_per_day": 5059.130263157895,
+      "like_rate_pct": 0.7750968220822229,
+      "comment_rate_pct": 0.08062546635980442,
+      "url": "https://www.youtube.com/watch?v=iMf5iCFz5wY"
+    }
+  ],
+  "top_like_rate_min_100k_views": [
+    {
+      "video_id": "A3NOqdGeqcQ",
+      "title": "【第１回】VTuber璃奈ちゃん～はじめまして～",
+      "publish_date": "2022-12-27",
+      "duration_sec": 363,
+      "views": 165014,
+      "likes": 12376,
+      "comments": 584.0,
+      "views_per_day": 113.72432804962095,
+      "like_rate_pct": 7.499969699540646,
+      "comment_rate_pct": 0.35390936526597744,
+      "url": "https://www.youtube.com/watch?v=A3NOqdGeqcQ"
+    },
+    {
+      "video_id": "pnbK_7UleMc",
+      "title": "【CM】μ’sが歌う全楽曲の歌詞集「ラブライブ！ Lyric Bible from μ’s」【受注生産商品】",
+      "publish_date": "2020-01-17",
+      "duration_sec": 30,
+      "views": 138294,
+      "likes": 8442,
+      "comments": 587.0,
+      "views_per_day": 54.74821852731591,
+      "like_rate_pct": 6.104386307431993,
+      "comment_rate_pct": 0.42445803867123666,
+      "url": "https://www.youtube.com/watch?v=pnbK_7UleMc"
+    },
+    {
+      "video_id": "sJqT3w813q8",
+      "title": "『きょうのAqours』第1回 高海千歌 『Today's Aqours』 #1 Chika Takami",
+      "publish_date": "2021-10-29",
+      "duration_sec": 144,
+      "views": 162545,
+      "likes": 9580,
+      "comments": 615.0,
+      "views_per_day": 86.69066666666667,
+      "like_rate_pct": 5.893752499307884,
+      "comment_rate_pct": 0.3783567627426251,
+      "url": "https://www.youtube.com/watch?v=sJqT3w813q8"
+    },
+    {
+      "video_id": "cl81btKLFI4",
+      "title": "ラブライブ！サンシャイン!!×サイバーセキュリティ月間告知映像(1年生編)",
+      "publish_date": "2021-02-01",
+      "duration_sec": 156,
+      "views": 125259,
+      "likes": 7319,
+      "comments": 461.0,
+      "views_per_day": 58.395804195804196,
+      "like_rate_pct": 5.843093111073855,
+      "comment_rate_pct": 0.3680374264523906,
+      "url": "https://www.youtube.com/watch?v=cl81btKLFI4"
+    },
+    {
+      "video_id": "aia6JCXkiu0",
+      "title": "＜2021年5月8日・9日公開＞ラブライブ！虹ヶ咲学園スクールアイドル同好会　新情報",
+      "publish_date": "2021-05-09",
+      "duration_sec": 186,
+      "views": 116659,
+      "likes": 6737,
+      "comments": 834.0,
+      "views_per_day": 56.96240234375,
+      "like_rate_pct": 5.7749509253465225,
+      "comment_rate_pct": 0.7149041222708921,
+      "url": "https://www.youtube.com/watch?v=aia6JCXkiu0"
+    },
+    {
+      "video_id": "UFPt2tnCn-k",
+      "title": "『きょうのAqours』第3回 津島善子 『Today's Aqours』 #3 Yoshiko Tsushima",
+      "publish_date": "2022-02-03",
+      "duration_sec": 161,
+      "views": 130200,
+      "likes": 7462,
+      "comments": 399.0,
+      "views_per_day": 73.22834645669292,
+      "like_rate_pct": 5.731182795698925,
+      "comment_rate_pct": 0.3064516129032258,
+      "url": "https://www.youtube.com/watch?v=UFPt2tnCn-k"
+    },
+    {
+      "video_id": "ktqJqE4bT7Y",
+      "title": "LoveLive! Series Official Playlist ~ Summer has come 2022 ~",
+      "publish_date": "2022-08-01",
+      "duration_sec": 2016,
+      "views": 183742,
+      "likes": 10418,
+      "comments": 504.0,
+      "views_per_day": 114.91056910569105,
+      "like_rate_pct": 5.669906717027136,
+      "comment_rate_pct": 0.27429765649660937,
+      "url": "https://www.youtube.com/watch?v=ktqJqE4bT7Y"
+    },
+    {
+      "video_id": "2LQq9ZR4Tys",
+      "title": "【2nd Liveにて公開】虹ヶ咲学園スクールアイドル同好会からのお知らせ",
+      "publish_date": "2020-09-12",
+      "duration_sec": 191,
+      "views": 126245,
+      "likes": 7075,
+      "comments": 617.0,
+      "views_per_day": 55.20113686051596,
+      "like_rate_pct": 5.604182343855202,
+      "comment_rate_pct": 0.48873222701889185,
+      "url": "https://www.youtube.com/watch?v=2LQq9ZR4Tys"
+    },
+    {
+      "video_id": "R4Nfoj-r_m8",
+      "title": "【#13 本日放送】TVアニメ2期スペシャルPV 虹ヶ咲学園スクールアイドル同好会 ver.【ラブライブ！虹ヶ咲学園スクールアイドル同好会】",
+      "publish_date": "2022-06-24",
+      "duration_sec": 80,
+      "views": 104266,
+      "likes": 5765,
+      "comments": 336.0,
+      "views_per_day": 63.69334147831399,
+      "like_rate_pct": 5.529127424088389,
+      "comment_rate_pct": 0.32225269982544646,
+      "url": "https://www.youtube.com/watch?v=R4Nfoj-r_m8"
+    },
+    {
+      "video_id": "OTg6gBFEN3A",
+      "title": "『幻日のヨハネ -SUNSHINE in the MIRROR-』シリーズアニメ制作決定ティザーPV",
+      "publish_date": "2022-06-26",
+      "duration_sec": 84,
+      "views": 318556,
+      "likes": 17395,
+      "comments": 1300.0,
+      "views_per_day": 194.83547400611621,
+      "like_rate_pct": 5.460578359848818,
+      "comment_rate_pct": 0.4080915129521968,
+      "url": "https://www.youtube.com/watch?v=OTg6gBFEN3A"
+    },
+    {
+      "video_id": "ozuK90fmjyw",
+      "title": "【幻日のヨハネ】TVアニメ告知映像",
+      "publish_date": "2023-02-12",
+      "duration_sec": 90,
+      "views": 108149,
+      "likes": 5867,
+      "comments": 418.0,
+      "views_per_day": 77.02920227920228,
+      "like_rate_pct": 5.424923022866601,
+      "comment_rate_pct": 0.386503804935783,
+      "url": "https://www.youtube.com/watch?v=ozuK90fmjyw"
+    },
+    {
+      "video_id": "ZkWCwZBgpMg",
+      "title": "【試聴動画】Making of 「永久hours」",
+      "publish_date": "2024-12-05",
+      "duration_sec": 646,
+      "views": 100165,
+      "likes": 5338,
+      "comments": 241.0,
+      "views_per_day": 134.9932614555256,
+      "like_rate_pct": 5.329206808765536,
+      "comment_rate_pct": 0.24060300504168122,
+      "url": "https://www.youtube.com/watch?v=ZkWCwZBgpMg"
+    },
+    {
+      "video_id": "QrEeDL3Qohs",
+      "title": "【試聴動画】A song for You! You? You!! / μ’s",
+      "publish_date": "2020-01-19",
+      "duration_sec": 145,
+      "views": 446810,
+      "likes": 23761,
+      "comments": 2600.0,
+      "views_per_day": 177.0245641838352,
+      "like_rate_pct": 5.317920368836866,
+      "comment_rate_pct": 0.5819028222286877,
+      "url": "https://www.youtube.com/watch?v=QrEeDL3Qohs"
+    },
+    {
+      "video_id": "tpIgXwVuIU4",
+      "title": "ラブライブ！サンシャイン!! Aqours 5th Anniversary プロジェクト発表動画",
+      "publish_date": "2020-04-04",
+      "duration_sec": 167,
+      "views": 150538,
+      "likes": 7886,
+      "comments": 911.0,
+      "views_per_day": 61.494281045751634,
+      "like_rate_pct": 5.238544420677836,
+      "comment_rate_pct": 0.605162816033161,
+      "url": "https://www.youtube.com/watch?v=tpIgXwVuIU4"
+    },
+    {
+      "video_id": "F2scIxeixws",
+      "title": "Aqours / We Are Challengers Project テーマソングPV ティザー映像",
+      "publish_date": "2021-05-02",
+      "duration_sec": 40,
+      "views": 199508,
+      "likes": 10447,
+      "comments": 606.0,
+      "views_per_day": 97.08418491484186,
+      "like_rate_pct": 5.236381498486276,
+      "comment_rate_pct": 0.3037472181566654,
+      "url": "https://www.youtube.com/watch?v=F2scIxeixws"
+    },
+    {
+      "video_id": "E8G5HMS27QQ",
+      "title": "『きょうのAqours』第2回 渡辺 曜 『Today's Aqours』 #2 You Watanabe",
+      "publish_date": "2021-11-27",
+      "duration_sec": 164,
+      "views": 130791,
+      "likes": 6781,
+      "comments": 358.0,
+      "views_per_day": 70.8510292524377,
+      "like_rate_pct": 5.184607503574405,
+      "comment_rate_pct": 0.27371913969615647,
+      "url": "https://www.youtube.com/watch?v=E8G5HMS27QQ"
+    },
+    {
+      "video_id": "sWGshgWpq-8",
+      "title": "「ラブライブ！スーパースター!! Liella! First LoveLive! Tour ～Starlines～」ティザー映像",
+      "publish_date": "2021-10-24",
+      "duration_sec": 35,
+      "views": 101217,
+      "likes": 5196,
+      "comments": 235.0,
+      "views_per_day": 53.83882978723404,
+      "like_rate_pct": 5.133525000740982,
+      "comment_rate_pct": 0.23217443710048707,
+      "url": "https://www.youtube.com/watch?v=sWGshgWpq-8"
+    },
+    {
+      "video_id": "q1cWrAsO0jk",
+      "title": "TVアニメ「ラブライブ！スーパースター!!」PV",
+      "publish_date": "2021-06-27",
+      "duration_sec": 85,
+      "views": 159460,
+      "likes": 8166,
+      "comments": 799.0,
+      "views_per_day": 79.76988494247124,
+      "like_rate_pct": 5.121033488022075,
+      "comment_rate_pct": 0.5010660980810234,
+      "url": "https://www.youtube.com/watch?v=q1cWrAsO0jk"
+    },
+    {
+      "video_id": "LkarvxGRn8U",
+      "title": "ラブライブ！スーパースター!! TVアニメ2期 制作決定 動画",
+      "publish_date": "2021-10-24",
+      "duration_sec": 38,
+      "views": 222563,
+      "likes": 11387,
+      "comments": 1000.0,
+      "views_per_day": 118.3845744680851,
+      "like_rate_pct": 5.116304147589671,
+      "comment_rate_pct": 0.4493109816097015,
+      "url": "https://www.youtube.com/watch?v=LkarvxGRn8U"
+    },
+    {
+      "video_id": "3wCwkmgXdOY",
+      "title": "【特報】映画「Aqours Documentary」9.26 FRI. ROADSHOW",
+      "publish_date": "2025-06-28",
+      "duration_sec": 60,
+      "views": 172046,
+      "likes": 8741,
+      "comments": 599.0,
+      "views_per_day": 320.38361266294226,
+      "like_rate_pct": 5.080617974262697,
+      "comment_rate_pct": 0.3481627006730758,
+      "url": "https://www.youtube.com/watch?v=3wCwkmgXdOY"
+    }
+  ],
+  "top_comment_rate_min_100k_views": [
+    {
+      "video_id": "QDSTvvHsStA",
+      "title": "【スクスタ】ストーリー20章予告動画～2nd Season開幕！～",
+      "publish_date": "2020-10-30",
+      "duration_sec": 213,
+      "views": 114748,
+      "likes": 1959,
+      "comments": 1600.0,
+      "views_per_day": 51.249665029030815,
+      "like_rate_pct": 1.7072192979398333,
+      "comment_rate_pct": 1.3943598145501448,
+      "url": "https://www.youtube.com/watch?v=QDSTvvHsStA"
+    },
+    {
+      "video_id": "rFQC9FVXiu0",
+      "title": "【特報映像】映画『ラブライブ！虹ヶ咲学園スクールアイドル同好会 完結編 第1章』",
+      "publish_date": "2024-04-19",
+      "duration_sec": 30,
+      "views": 171055,
+      "likes": 4206,
+      "comments": 1400.0,
+      "views_per_day": 175.98251028806584,
+      "like_rate_pct": 2.4588582619625265,
+      "comment_rate_pct": 0.8184502060740697,
+      "url": "https://www.youtube.com/watch?v=rFQC9FVXiu0"
+    },
+    {
+      "video_id": "aia6JCXkiu0",
+      "title": "＜2021年5月8日・9日公開＞ラブライブ！虹ヶ咲学園スクールアイドル同好会　新情報",
+      "publish_date": "2021-05-09",
+      "duration_sec": 186,
+      "views": 116659,
+      "likes": 6737,
+      "comments": 834.0,
+      "views_per_day": 56.96240234375,
+      "like_rate_pct": 5.7749509253465225,
+      "comment_rate_pct": 0.7149041222708921,
+      "url": "https://www.youtube.com/watch?v=aia6JCXkiu0"
+    },
+    {
+      "video_id": "SSOiNZ1y2-8",
+      "title": "『ラブライブ！スクールアイドルフェスティバル ～after school ACTIVITY～ わいわい！Home Meeting!!』ティザートレーラー",
+      "publish_date": "2020-10-10",
+      "duration_sec": 60,
+      "views": 107010,
+      "likes": 5297,
+      "comments": 697.0,
+      "views_per_day": 47.37051792828685,
+      "like_rate_pct": 4.950004672460518,
+      "comment_rate_pct": 0.6513409961685823,
+      "url": "https://www.youtube.com/watch?v=SSOiNZ1y2-8"
+    },
+    {
+      "video_id": "0L5CKxGnrAY",
+      "title": "【響け！ときめきーー。】TVアニメ「ラブライブ！虹ヶ咲学園スクールアイドル同好会」2期放送情報🌈",
+      "publish_date": "2021-10-03",
+      "duration_sec": 78,
+      "views": 141930,
+      "likes": 6302,
+      "comments": 918.0,
+      "views_per_day": 74.66070489216202,
+      "like_rate_pct": 4.4402170083844155,
+      "comment_rate_pct": 0.6467977171845276,
+      "url": "https://www.youtube.com/watch?v=0L5CKxGnrAY"
+    },
+    {
+      "video_id": "tpIgXwVuIU4",
+      "title": "ラブライブ！サンシャイン!! Aqours 5th Anniversary プロジェクト発表動画",
+      "publish_date": "2020-04-04",
+      "duration_sec": 167,
+      "views": 150538,
+      "likes": 7886,
+      "comments": 911.0,
+      "views_per_day": 61.494281045751634,
+      "like_rate_pct": 5.238544420677836,
+      "comment_rate_pct": 0.605162816033161,
+      "url": "https://www.youtube.com/watch?v=tpIgXwVuIU4"
+    },
+    {
+      "video_id": "QrEeDL3Qohs",
+      "title": "【試聴動画】A song for You! You? You!! / μ’s",
+      "publish_date": "2020-01-19",
+      "duration_sec": 145,
+      "views": 446810,
+      "likes": 23761,
+      "comments": 2600.0,
+      "views_per_day": 177.0245641838352,
+      "like_rate_pct": 5.317920368836866,
+      "comment_rate_pct": 0.5819028222286877,
+      "url": "https://www.youtube.com/watch?v=QrEeDL3Qohs"
+    },
+    {
+      "video_id": "Th9HK0otuSo",
+      "title": "ラブライブ！スーパースター!! プロジェクト紹介動画 最新版",
+      "publish_date": "2020-12-14",
+      "duration_sec": 81,
+      "views": 213115,
+      "likes": 6867,
+      "comments": 1200.0,
+      "views_per_day": 97.13536918869644,
+      "like_rate_pct": 3.2222039743800295,
+      "comment_rate_pct": 0.5630762733735307,
+      "url": "https://www.youtube.com/watch?v=Th9HK0otuSo"
+    },
+    {
+      "video_id": "5hDr2yy_ePU",
+      "title": "＜2021年2月22日公開＞ラブライブ ！シリーズ最新情報発表PV",
+      "publish_date": "2021-02-22",
+      "duration_sec": 225,
+      "views": 128906,
+      "likes": 5224,
+      "comments": 724.0,
+      "views_per_day": 60.69020715630885,
+      "like_rate_pct": 4.05256543527842,
+      "comment_rate_pct": 0.5616495741082649,
+      "url": "https://www.youtube.com/watch?v=5hDr2yy_ePU"
+    },
+    {
+      "video_id": "3K_52NeSB0M",
+      "title": "ラブライブ！新シリーズプロジェクト 紹介動画",
+      "publish_date": "2020-05-18",
+      "duration_sec": 72,
+      "views": 253101,
+      "likes": 7715,
+      "comments": 1400.0,
+      "views_per_day": 105.28327787021631,
+      "like_rate_pct": 3.0481902481618013,
+      "comment_rate_pct": 0.5531388655121868,
+      "url": "https://www.youtube.com/watch?v=3K_52NeSB0M"
+    },
+    {
+      "video_id": "J53K1Ti8Qmo",
+      "title": "ラブライブ！虹ヶ咲学園スクールアイドル同好会　劇場上映シリーズ３部作制作決定！",
+      "publish_date": "2023-06-23",
+      "duration_sec": 85,
+      "views": 140360,
+      "likes": 6516,
+      "comments": 771.0,
+      "views_per_day": 110.25923016496465,
+      "like_rate_pct": 4.6423482473639215,
+      "comment_rate_pct": 0.5493017953833,
+      "url": "https://www.youtube.com/watch?v=J53K1Ti8Qmo"
+    },
+    {
+      "video_id": "ITLAQeLHG7A",
+      "title": "ラブライブ！シリーズ最新情報(2021年8月23日)",
+      "publish_date": "2021-08-23",
+      "duration_sec": 114,
+      "views": 125562,
+      "likes": 4780,
+      "comments": 670.0,
+      "views_per_day": 64.65602471678682,
+      "like_rate_pct": 3.8068842484191077,
+      "comment_rate_pct": 0.5336009302177411,
+      "url": "https://www.youtube.com/watch?v=ITLAQeLHG7A"
+    },
+    {
+      "video_id": "ODC1Irj8ZdQ",
+      "title": "【来冬劇場公開予定】映画『ラブライブ！虹ヶ咲学園スクールアイドル同好会 完結編 最終章』",
+      "publish_date": "2026-01-12",
+      "duration_sec": 44,
+      "views": 113414,
+      "likes": 5287,
+      "comments": 597.0,
+      "views_per_day": 334.5545722713864,
+      "like_rate_pct": 4.6616819792970885,
+      "comment_rate_pct": 0.5263900400303313,
+      "url": "https://www.youtube.com/watch?v=ODC1Irj8ZdQ"
+    },
+    {
+      "video_id": "nl9exksBKc4",
+      "title": "【ニジガクみゅ〜じっくウィーク！〜6週目〜】Fire Bird / 朝香果林(CV.久保田未夢)",
+      "publish_date": "2020-07-02",
+      "duration_sec": 116,
+      "views": 169125,
+      "likes": 5693,
+      "comments": 852.0,
+      "views_per_day": 71.6935142009326,
+      "like_rate_pct": 3.3661492978566145,
+      "comment_rate_pct": 0.503769401330377,
+      "url": "https://www.youtube.com/watch?v=nl9exksBKc4"
+    },
+    {
+      "video_id": "o_agAlSU82o",
+      "title": "【試聴動画】LoveLive! Sunshine!! Ohara Mari First Solo Concert Album 〜New winding road〜",
+      "publish_date": "2021-05-25",
+      "duration_sec": 736,
+      "views": 239447,
+      "likes": 11112,
+      "comments": 1200.0,
+      "views_per_day": 117.8380905511811,
+      "like_rate_pct": 4.640692929959448,
+      "comment_rate_pct": 0.501154744056096,
+      "url": "https://www.youtube.com/watch?v=o_agAlSU82o"
+    },
+    {
+      "video_id": "q1cWrAsO0jk",
+      "title": "TVアニメ「ラブライブ！スーパースター!!」PV",
+      "publish_date": "2021-06-27",
+      "duration_sec": 85,
+      "views": 159460,
+      "likes": 8166,
+      "comments": 799.0,
+      "views_per_day": 79.76988494247124,
+      "like_rate_pct": 5.121033488022075,
+      "comment_rate_pct": 0.5010660980810234,
+      "url": "https://www.youtube.com/watch?v=q1cWrAsO0jk"
+    },
+    {
+      "video_id": "NMOI1Om9pSo",
+      "title": "ラブライブ！スーパースター!! TVアニメ3期PV",
+      "publish_date": "2024-08-04",
+      "duration_sec": 70,
+      "views": 167966,
+      "likes": 5806,
+      "comments": 832.0,
+      "views_per_day": 194.18034682080926,
+      "like_rate_pct": 3.456651941464344,
+      "comment_rate_pct": 0.49533834228355744,
+      "url": "https://www.youtube.com/watch?v=NMOI1Om9pSo"
+    },
+    {
+      "video_id": "Dfqo7dVCJfY",
+      "title": "【試聴動画】LoveLive! Sunshine!! Kunikida Hanamaru First Solo Concert Album 〜おやすみなさん！〜",
+      "publish_date": "2021-02-15",
+      "duration_sec": 716,
+      "views": 243298,
+      "likes": 10063,
+      "comments": 1200.0,
+      "views_per_day": 114.17081182543407,
+      "like_rate_pct": 4.136080033539117,
+      "comment_rate_pct": 0.49322230351256485,
+      "url": "https://www.youtube.com/watch?v=Dfqo7dVCJfY"
+    },
+    {
+      "video_id": "aW2xzBPxd80",
+      "title": "【試聴動画】LoveLive! Sunshine!! Kurosawa Dia First Solo Concert Album 〜WHITE FIRST LOVE〜",
+      "publish_date": "2020-12-09",
+      "duration_sec": 777,
+      "views": 263862,
+      "likes": 12144,
+      "comments": 1300.0,
+      "views_per_day": 119.9918144611187,
+      "like_rate_pct": 4.602405803033404,
+      "comment_rate_pct": 0.49268178062775236,
+      "url": "https://www.youtube.com/watch?v=aW2xzBPxd80"
+    },
+    {
+      "video_id": "2LQq9ZR4Tys",
+      "title": "【2nd Liveにて公開】虹ヶ咲学園スクールアイドル同好会からのお知らせ",
+      "publish_date": "2020-09-12",
+      "duration_sec": 191,
+      "views": 126245,
+      "likes": 7075,
+      "comments": 617.0,
+      "views_per_day": 55.20113686051596,
+      "like_rate_pct": 5.604182343855202,
+      "comment_rate_pct": 0.48873222701889185,
+      "url": "https://www.youtube.com/watch?v=2LQq9ZR4Tys"
+    }
+  ],
+  "caveats": [
+    "觀看／按讚／留言為擷取當下累計值，會隨時間增加；跨年份直接比較總觀看數有年齡混雜，因此同時提供 views_per_day。",
+    "views_per_day 假設觀看均勻累積，實際多為發布初期集中，僅作粗略年齡校正，不等同近期熱度。",
+    "系列與內容分類為標題關鍵字啟發式、多標籤，同一影片可重複計入；未命中不代表不屬於該系列。",
+    "相關係數不代表因果；原始分布高度右偏，應優先看中位數、Spearman 與 log 尺度。"
+  ]
+}

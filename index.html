@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Love Live! YouTube 影片 EDA</title>
+<meta name="description" content="Love Live! 系列官方 YouTube 頻道公開長影片探索性數據分析互動儀表板">
+<meta name="theme-color" content="#e91e63">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <div>
+    <p class="eyebrow">PWA · GitHub Pages · EDA</p>
+    <h1>🎵 Love Live! 系列官方 YouTube 頻道影片分析</h1>
+    <p id="subtitle">載入資料中…</p>
+  </div>
+  <button id="installBtn" hidden>安裝 PWA</button>
+</header>
+
+<section class="panel filters" aria-label="篩選">
+  <label>標題關鍵字<input id="q" type="search" placeholder="例：Aqours、MV、ラジオ"></label>
+  <label>系列群組<select id="series"><option value="">全部系列</option></select></label>
+  <label>內容類型<select id="content"><option value="">全部類型</option></select></label>
+  <label>起始年<select id="yearFrom"></select></label>
+  <label>結束年<select id="yearTo"></select></label>
+  <label>最低觀看<input id="minViews" type="number" min="0" step="10000" value="0"></label>
+  <label>最長時長（分鐘）<input id="maxDur" type="number" min="1" value="9999"></label>
+  <button id="reset" type="button">重設</button>
+</section>
+
+<section id="kpis" class="kpis" aria-label="關鍵指標"></section>
+
+<main>
+  <section class="panel">
+    <h2>EDA 重點</h2>
+    <div id="insights" class="insights"></div>
+    <p class="note">觀看／按讚／留言為擷取當下累計值；跨年份比較有累計時間混雜，因此同時看「觀看/天」粗略年齡校正。系列與內容分類為標題關鍵字多標籤啟發式。</p>
+  </section>
+
+  <section class="grid2">
+    <article class="panel"><h2>每月發布支數</h2><div id="monthlyChart" class="chart"></div></article>
+    <article class="panel"><h2>年度中位觀看與觀看/天</h2><div id="yearlyChart" class="chart"></div><div id="yearlyTable"></div></article>
+  </section>
+
+  <section class="grid2">
+    <article class="panel"><h2>觀看數分布（log10）</h2><div id="histChart" class="chart"></div></article>
+    <article class="panel"><h2>時長 × 觀看（log–log）</h2><div id="scatterChart" class="chart"></div></article>
+  </section>
+
+  <section class="grid2">
+    <article class="panel"><h2>時長區間</h2><div id="durationTable"></div></article>
+    <article class="panel"><h2>相關係數（Spearman）</h2><div id="corrTable"></div></article>
+  </section>
+
+  <section class="grid2">
+    <article class="panel"><h2>系列關鍵字群組</h2><div id="seriesTable"></div></article>
+    <article class="panel"><h2>內容類型關鍵字群組</h2><div id="contentTable"></div></article>
+  </section>
+
+  <section class="panel">
+    <div class="row"><h2>排行榜 Top 20</h2>
+      <label>指標<select id="rankMetric">
+        <option value="views">觀看</option><option value="views_per_day">觀看/天</option>
+        <option value="likes">按讚</option><option value="comments">留言</option>
+        <option value="like_rate_pct">按讚率%</option><option value="comment_rate_pct">留言率%</option>
+      </select></label>
+    </div>
+    <div id="rankTable" class="tablewrap"></div>
+  </section>
+
+  <section class="panel">
+    <div class="row"><h2>影片資料（篩選後前 100 筆）</h2>
+      <button id="download" type="button">下載篩選結果 CSV</button></div>
+    <div id="dataTable" class="tablewrap"></div>
+  </section>
+</main>
+
+<footer>
+  <p>資料來源：<a href="https://www.youtube.com/@lovelive_series/videos" target="_blank" rel="noopener">@lovelive_series 影片分頁</a>（不含 Shorts／直播）·
+  <a href="data/lovelive_series_videos.csv">原始 CSV</a> · <a href="docs/eda_report.md">EDA 報告</a></p>
+  <p id="extractInfo"></p>
+</footer>
+<script src="app.js" defer></script>
+</body>
+</html>

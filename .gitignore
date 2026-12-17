@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+_site/
+icons/icon-192.png
+icons/icon-512.png
+.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
